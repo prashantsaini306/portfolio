@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Science Portfolio | IIT Mandi</title>
+    <style>
+        /* --- RESET & BASIC STYLES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        ul {
+            list-style: none;
+        }
+
+        /* --- TYPOGRAPHY --- */
+        h1, h2, h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        h1 { font-size: 2.5rem; font-weight: 700; }
+        h2 { font-size: 2rem; margin-bottom: 30px; text-align: center; position: relative; }
+        h2::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: #3498db;
+            margin: 10px auto;
+        }
+        p { margin-bottom: 15px; }
+
+        /* --- LAYOUT UTILITIES --- */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .section {
+            padding: 60px 0;
+        }
+        .btn {
+            display: inline-block;
+            background: #3498db;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: background 0.3s;
+            margin-right: 10px;
+        }
+        .btn:hover { background: #2980b9; }
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #3498db;
+            color: #3498db;
+        }
+        .btn-outline:hover {
+            background: #3498db;
+            color: #fff;
+        }
+
+        /* --- HERO SECTION --- */
+        #hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(135deg, #ece9e6 0%, #ffffff 100%);
+            padding: 20px;
+        }
+        .hero-subtitle {
+            font-size: 1.2rem;
+            color: #7f8c8d;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+        .hero-desc {
+            max-width: 600px;
+            margin-bottom: 30px;
+            color: #555;
+        }
+
+        /* --- ABOUT SECTION --- */
+        #about { background: #fff; }
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        /* --- PROJECTS SECTION --- */
+        #projects { background: #f4f7f6; }
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .project-card {
+            background: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+            border-top: 4px solid #3498db;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+        .project-tag {
+            display: inline-block;
+            background: #e1f0fa;
+            color: #2980b9;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        .project-details strong {
+            color: #2c3e50;
+        }
+        .project-links {
+            margin-top: 15px;
+        }
+        .project-links a {
+            font-size: 0.9rem;
+            color: #3498db;
+            font-weight: 600;
+        }
+
+        /* --- SKILLS SECTION --- */
+        #skills { background: #fff; }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+        .skill-category h3 {
+            font-size: 1.2rem;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+        .skill-category ul li {
+            margin-bottom: 8px;
+            color: #555;
+        }
+
+        /* --- CONTACT/FOOTER --- */
+        #contact {
+            background: #2c3e50;
+            color: #ecf0f1;
+            text-align: center;
+            padding: 40px 0;
+        }
+        #contact h2 { color: #ecf0f1; }
+        #contact a { color: #3498db; }
+        .footer-links {
+            margin-top: 20px;
+        }
+        .footer-links a {
+            margin: 0 15px;
+            font-size: 1.1rem;
+            color: #fff;
+        }
+        .footer-links a:hover { color: #3498db; }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .hero-desc { font-size: 0.95rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <section id="hero">
+        <h1>[Prashant Saini]</h1>
+        <p class="hero-subtitle">Data Scientist | Data Analyst | Applied Mathematics MSc @ IIT Mandi</p>
+        <p class="hero-desc">
+            I work with real-world data to extract insights using statistics, Python, and mathematical modelling. My interests lie in climate analytics, machine learning, and data-driven problem solving.
+        </p>
+        <div class="hero-btns">
+            <a href="#projects" class="btn">View Projects</a>
+            <a href="Updated cv.pdf" class="btn btn-outline" target="_blank">Download Resume</a> </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <p>I am a Master’s student in Applied Mathematics at IIT Mandi with strong foundations in statistics, probability, numerical methods, and data analysis.</p>
+                <p>I have hands-on experience working with real-world datasets through projects in cyclone analysis, machine learning, and predictive analytics. I primarily use Python for data cleaning, exploratory analysis, modelling, and visualization.</p>
+                <p>I enjoy applying mathematical reasoning to practical problems and am currently seeking entry-level roles in data science or data analytics where structured thinking and data-driven insights are valued.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <div class="project-grid">
+
+                <div class="project-card">
+                    <span class="project-tag">Climate Analytics</span>
+                    <h3>Cyclone Analysis & Climate Study</h3>
+                    <p>Analyzed long-term trends and seasonal variability of tropical cyclones over the North Indian Ocean using the IBTrACS dataset (2010–2024).</p>
+                    <div class="project-details">
+                        <p><strong>Approach:</strong> Cleaned track-level data and compared basin-wise behavior (Arabian Sea vs Bay of Bengal).</p>
+                        <p><strong>Key Insight:</strong> Identified distinct seasonal clustering and intensity differences between basins.</p>
+                        <p><strong>Tools:</strong> Python, Pandas, Matplotlib</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="#">View on GitHub &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="project-tag">Vector Calculus / Math</span>
+                    <h3>Weather Gradient Vector Tracker</h3>
+                    <p>Developed a tool to identify spatial variations and directional changes in weather parameters from gridded data.</p>
+                    <div class="project-details">
+                        <p><strong>Approach:</strong> Computed gradients and utilized vector field concepts to track spatial changes.</p>
+                        <p><strong>Key Insight:</strong> Successfully modeled directional weather shifts using mathematical gradients.</p>
+                        <p><strong>Tools:</strong> Python, NumPy, Vector Calculus</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="#">View on GitHub &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="project-tag">Machine Learning</span>
+                    <h3>Credit Card Fraud Detection</h3>
+                    <p>Built a classification model to detect fraudulent transactions within a highly imbalanced dataset.</p>
+                    <div class="project-details">
+                        <p><strong>Approach:</strong> Applied Logistic Regression with class weighting and rigorous feature scaling.</p>
+                        <p><strong>Key Insight:</strong> Significantly improved recall for the minority (fraud) class without overfitting.</p>
+                        <p><strong>Tools:</strong> Scikit-learn, Pandas</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="#">View on GitHub &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="project-tag">NLP</span>
+                    <h3>Spam Email Detection</h3>
+                    <p>A text classification system to filter spam vs. non-spam emails using Natural Language Processing.</p>
+                    <div class="project-details">
+                        <p><strong>Approach:</strong> Utilized TF-IDF for text vectorization and a Naive Bayes classifier.</p>
+                        <p><strong>Tools:</strong> Python, Scikit-learn, NLP</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="#">View on GitHub &rarr;</a>
+                    </div>
+                </div>
+
+                 <div class="project-card">
+                    <span class="project-tag">Predictive Analytics</span>
+                    <h3>IPL Match Outcome Prediction</h3>
+                    <p>Predicting the winner of IPL cricket matches based on historical data.</p>
+                    <div class="project-details">
+                        <p><strong>Approach:</strong> Feature engineered variables like toss, venue, and team history; trained a Random Forest model.</p>
+                        <p><strong>Tools:</strong> Python, Pandas, Scikit-learn</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="#">View on GitHub &rarr;</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming</h3>
+                    <ul>
+                        <li>Python</li>
+                        <li>SQL</li>
+                        <li>R (Basic)</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Data Analysis</h3>
+                    <ul>
+                        <li>Pandas / NumPy</li>
+                        <li>Data Cleaning</li>
+                        <li>Matplotlib / Seaborn</li>
+                        <li>EDA</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Machine Learning</h3>
+                    <ul>
+                        <li>Regression / Classification</li>
+                        <li>Scikit-learn</li>
+                        <li>Time-Series Analysis</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Mathematics</h3>
+                    <ul>
+                        <li>Probability & Statistics</li>
+                        <li>Linear Algebra</li>
+                        <li>Numerical Methods</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <h2>Let's Connect</h2>
+            <p>I am currently open to opportunities in Data Science and Analytics.</p>
+            <div class="footer-links">
+                <a href="mailto:your.email@example.com">Email Me</a>
+                <a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a>
+                <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+            </div>
+            <p style="margin-top: 30px; font-size: 0.8rem; opacity: 0.7;">&copy; 2024 [Your Name]. Built with Mathematical Precision.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
